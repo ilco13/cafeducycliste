@@ -273,8 +273,8 @@ details.tune summary { cursor: pointer; font-weight: 600; }
 <script>
 (() => {
   const SLOTS = [
-    { key: 'sous', label: 'Sous-maillot', optional: true },
-    { key: 'haut', label: 'Maillot' },
+    { key: 'sous', label: 'Sous-maillot', optional: true, none: 'Aucun' },
+    { key: 'haut', label: 'Maillot', optional: true, none: 'Aucun' },
     { key: 'couche', label: 'Veste / gilet', optional: true },
     { key: 'bas', label: 'Cuissard / collant' },
     { key: 'gants', label: 'Gants' },
@@ -668,6 +668,7 @@ details.tune summary { cursor: pointer; font-weight: 600; }
     let lo = -99, hi = 99;
     // La couche extérieure abaisse la plage du haut : on la combine au maillot.
     const top = byId.get(state.outfit.haut), layer = byId.get(state.outfit.couche);
+    if (!top && !layer) return { ok: false, text: byId.get(state.outfit.sous) ? 'Sans maillot ni veste : le sous-maillot seul ne suffit pas pour rouler.' : 'Il manque un haut : choisis un maillot ou une veste.', detail: '' };
     const ranges = [];
     const tr = topRange(byId.get(state.outfit.sous), top, layer);
     if (tr) ranges.push(tr);
@@ -726,7 +727,7 @@ details.tune summary { cursor: pointer; font-weight: 600; }
     const list = visible(state.tab);
     const slot = SLOTS.find((s) => s.key === state.tab);
     const cur = state.outfit[state.tab];
-    let html = slot.optional ? `<button type="button" class="card none-card" data-id="" aria-pressed="${!cur}">Aucune</button>` : '';
+    let html = slot.optional ? `<button type="button" class="card none-card" data-id="" aria-pressed="${!cur}">${slot.none || 'Aucune'}</button>` : '';
     html += list.map((it) => `<button type="button" class="card${washSet.has(it.id) ? ' washing' : ''}" data-id="${it.id}" aria-pressed="${it.id === cur}">
       <span class="ph"><img loading="lazy" src="${it.img}" alt=""></span>
       <span class="t">${itemTitle(it)}</span>
