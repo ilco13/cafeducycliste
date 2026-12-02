@@ -288,7 +288,7 @@ def main():
             'kind': bottom_kind(r) if SLOT[r['categorie']] == 'bas' else r['categorie'],
             'sleeves': ('none' if ('sleeveless' in handle or '-bsl-' in handle) else 'short' if r['modele'] == 'Liliane' else 'long')
             if r['categorie'] == 'sous_maillot' else None,
-            'turtleneck': False,  # Carmen : col rond (vérifié sur la fiche produit)
+            'turtleneck': r['modele'] == 'Carmen',  # la fiche dit « col rond », mais il couvre le cou à l'usage
             'img': 'assets/' + handle + '.webp', 'w': w, 'h': h, 'url': r['url'],
         })
         print('ok', handle)
