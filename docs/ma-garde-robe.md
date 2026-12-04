@@ -10,7 +10,7 @@ Source à jour : `configurateur/garde-robe.json` (identifiants du catalogue).
 
 ## Ce que je possède
 - **Maillots** : Constance Black / Avocado ; Constance Navy / Scots Pine ; Roxane Khaki ; Andrea Horizon Grey ; Angeline Dark Sea ; Laurette Jadeite ; Lydia Mountain Fog ; Fleurette Oyster Grey ; Endura Pro SL L/S Jersey Black Cherry
-- **Sous-maillots** : Judith Deep Water ; Carmen Anthracite ; Judith Anthracite ; Coline Puddle
+- **Sous-maillots** : Judith Deep Water ; Carmen Anthracite ; Judith Anthracite ; Coline Puddle (sans manches)
 - **Vestes** : Edith Mountain Fog ; Manon Oyster Grey ; Suzette Lemon Chrome
 - **Cuissards / collants** : Freida Navy ; Endura FS260 Thermo Bib Tights II Black ; Marie Carob ; Marinette Anthracite ; Elise Black ; Adrienne Navy ; Endura Pro SL Bib Shorts Deep Teal (visuel recoloré)
 - **Gants** : Lightweight Gloves Khaki ; Lightweight Gloves Black ; Softshell Gloves Black ; Summer Mitts White
